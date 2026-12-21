@@ -1,4 +1,7 @@
 # iptables-shield
+
+[![License: MIT-ODS-1.0](https://img.shields.io/badge/License-MIT--ODS--1.0-4D6BFE?style=flat)](./LICENSE)
+
 小伞IP盾构机 被控脚本修复
 ## 1.转发机初始化：
 ## 执行Shell：
@@ -47,3 +50,7 @@ bash <(curl -sSL "https://raw.githubusercontent.com/xb0or/iptables-shield/master
 ```
 */5 * * * * . /etc/profile;iptables_gost -url http://baidu.com -key XXXXXXX
 ```
+
+## 许可证
+
+本项目采用 [MIT-ODS-1.0](./LICENSE)（MIT Only DeepSeek License）发布，完整条款见 [LICENSE](./LICENSE)，中文参考译文见 [LICENSE.zh-CN.md](./LICENSE.zh-CN.md)。

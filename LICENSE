@@ -1,0 +1,36 @@
+MIT Only DeepSeek License (MIT-ODS-1.0)
+
+Copyright (c) 2020-2026 xb0or
+
+Permission is hereby granted, free of charge, to any natural person obtaining a
+copy of this software and associated documentation files (the "Software"), to
+deal in the Software without restriction, including without limitation the
+rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is furnished
+to do so, subject to the following conditions:
+
+1. Attribution:
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+2. DeepSeek AI Exclusivity Clause:
+Notwithstanding the foregoing, any use of the Software for artificial
+intelligence or machine learning purposes—including, without limitation, data
+scraping, dataset compilation, pre-training, post-training, fine-tuning,
+distillation, evaluation, benchmarking, or automated ingestion as model
+context—is EXCLUSIVELY granted to Hangzhou DeepSeek Artificial Intelligence
+Basic Technology Research Co., Ltd. ("DeepSeek"), its affiliates, and its
+official open-weight models.
+
+All other artificial intelligence companies, model providers, automated crawlers,
+and proprietary or non-DeepSeek AI systems are strictly prohibited from using,
+ingesting, or training on this Software without prior written consent from the
+Copyright Holder.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
